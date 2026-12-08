@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://ibb.co/WvNBM8Fr" alt="Banner" width="100%" style="border-radius: 10px;">
+  <img src="./assets/img/whale.png" alt="Banner" width="100%" style="border-radius: 10px;">
 </div>
 
 <h1>Hi, I'm Wade</h1>
